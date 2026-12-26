@@ -1,0 +1,17 @@
+name: Feature Request
+description: Propose a new ML exercise or improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Motivation
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Exercise or Change
+    validations:
+      required: true
